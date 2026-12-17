@@ -8,7 +8,7 @@ permalink: /privacy
 
 **Seen from Space: Satellite Map**
 
-Effective date: 26 October 2026 (version 1.1)<br>
+Effective date: 17 December 2026 (version 1.2.2)<br>
 Developer: Tigran Barseghyan<br>
 Contact: **developer.barseghyan@gmail.com**
 
@@ -36,7 +36,9 @@ A point's name, coordinates and notification settings are stored **only on your 
 
 ## Location
 
-The app asks for location access ("While Using the App") only when you tap **Use my location**, and reads a single position to create the point. It does not track you, does not read your location in the background, and works fully without the permission.
+The app asks for location access ("While Using the App") only when you tap **Use my location**, which reads a single position to create the point, or **Show where I am** on a place's page. It does not track you, does not read your location in the background, and works fully without the permission.
+
+With that permission, a place's page shows how far you are from the place and in which direction. The distance is worked out from your location on your iPhone, and your location is never sent to the developer.
 
 ## Predictions
 
@@ -129,8 +131,9 @@ All notifications are **local**: they are scheduled or posted by the app on your
 
 - **Pass alerts** contain the satellite, the kind of pass, the time and the name you gave the point.
 - **New image alerts** are posted when the app, checking in the background, finds a new Sentinel-2 image of a saved point. They contain the point's name, the satellite and the cloud cover.
+- **The trial reminder** is one notification before a free trial ends, with the renewal date and price and, if there were any, how many new images and changes the trial found. It is scheduled on your device only if you allowed the app's notifications, and is removed if you cancel the trial.
 
-Neither ever contains coordinates.
+None of them ever contains coordinates.
 
 ## Photos
 
